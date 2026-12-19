@@ -1,0 +1,9 @@
+sim.vvp
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.swp
+*.bak
+*~
+.DS_Store

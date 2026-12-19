@@ -1,2 +1,8 @@
-# sync_fifo_project
-Parameterized synchronous FIFO in Verilog (DATA_WIDTH=8, DEPTH=16) with 1-cycle registered read, full/empty flags and overflow/underflow protection. Self-checking Icarus Verilog testbench with 6 tests: reset, FIFO order, full/overflow, empty/underflow, simultaneous read+write and 200-cycle randomized stress vs golden model. Run: make sim. Verified.
+# Synchronous FIFO RTL & Verification
+Parameterized synchronous FIFO (DATA_WIDTH = 8, DEPTH = 16) with 1-cycle registered read output and complete self-checking testbench.
+## Run
+make sim
+## View Waveforms
+make wave
+## Clean
+make clean
